@@ -97,7 +97,7 @@ User (Browser)
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/social-media-analyzer.git
+git clone https://github.com/Rishav1317/social-media-analyzer.git
 cd social-media-analyzer
 
 # Install dependencies
